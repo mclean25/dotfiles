@@ -1,0 +1,4 @@
+interface:
+  display_name: "Land"
+  short_description: "Review, fix, open a PR, and land this branch"
+  default_prompt: "Use $land to review this branch, apply sound fixes, open its PR, and see it through review and merge."
