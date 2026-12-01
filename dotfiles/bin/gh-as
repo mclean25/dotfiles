@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+
+if [ "$#" -lt 2 ]; then
+    printf 'Usage: gh-as <account> <gh arguments...>\n' >&2
+    exit 2
+fi
+
+github_account="$1"
+shift
+
+github_token="$(gh auth token --hostname github.com --user "$github_account")"
+GH_HOST=github.com GH_TOKEN="$github_token" exec gh "$@"
