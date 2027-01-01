@@ -27,8 +27,6 @@ if command -v bun >/dev/null; then
     mkdir -p "$HOME/.bun"
     SHELL=/bin/zsh bun completions zsh > "$HOME/.bun/_bun"
 fi
-brew install koekeishiya/formulae/yabai
-brew install koekeishiya/formulae/skhd
 
 echo "Homebrew casks..."
 # Installs Casks
