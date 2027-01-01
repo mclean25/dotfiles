@@ -52,8 +52,6 @@ brew install --cask cleanshot
 brew install --cask zoom
 brew install --cask linear
 brew install --cask notion
-brew install --cask microsoft-excel
-brew install --cask microsoft-outlook
 brew install --cask scroll-reverser
 brew install --cask thaw
 brew install meetingbar
