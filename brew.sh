@@ -48,6 +48,7 @@ brew install --cask spotify
 brew install --cask visual-studio-code
 brew install --cask google-chrome
 brew install --cask cleanshot
+brew install --cask macshot
 brew install --cask zoom
 brew install --cask linear
 brew install --cask notion
