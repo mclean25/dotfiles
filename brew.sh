@@ -34,6 +34,7 @@ echo "Homebrew casks..."
 brew install pnpm
 
 brew install --cask 1password
+brew install --cask tailscale-app
 brew install --cask raycast
 brew install --cask tinycast && bash scripts/setup-tinycast.sh
 brew install --cask iterm2
